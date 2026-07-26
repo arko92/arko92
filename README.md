@@ -82,7 +82,6 @@ and research environments.
 - I enjoy working with people from different technical backgrounds.
 - I like learning new tools when they are useful for solving a problem.
 
-## GitHub Activity
 
 [![Arko's GitHub Stats](https://github-stats-extended.vercel.app/api?username=arko92&show_icons=true&include_all_commits=true&hide=contribs&custom_title=Arko%27s%20GitHub%20Stats&title_color=58A6FF&text_color=C9D1D9&icon_color=2DD4BF&ring_color=2DD4BF&border_color=30363D&bg_color=0D1117&border_radius=8&number_format=short)](https://github.com/arko92)
 
