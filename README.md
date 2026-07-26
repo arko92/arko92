@@ -13,51 +13,66 @@ and research environments.
 
 ## What I Work On
 
-| Area | Focus |
-|:---|:---|
-| **Digital Engineering** | Digital Twins, system simulation, and simulation-driven development |
-| **Systems & Product Development** | Systems engineering, product development, requirements, verification, and validation |
-| **Scientific Computing** | Numerical methods, solver development, parallel computing, HPC, and performance optimization |
-| **Engineering Software** | Backend services, APIs, automation tools, and technical applications |
-| **AI for Engineering** | Generative AI, RAG, machine learning, and AI-assisted workflows |
-| **Research & Prototyping** | Proofs of concept, numerical validation, and applied industrial R&D |
+**Engineering:** `Digital Twins` · `Systems & Product Development` · `System Simulation` · `Scientific Computing` · `Engineering Software`
+
+**Innovation:** `Research & Prototyping` · `Automation` · `Generative AI` · `Machine Learning` · `Verification & Validation`
 
 
 ## What I Work With
 
-*A selection of tools and technologies I have worked with across professional, academic, and personal projects.*
+<details>
+<summary><strong>Software Development</strong></summary>
 
-### Software Development
+<br>
 
-**Languages:** `Python` · `C#` · `C++` · `C` · `Fortran` · `MATLAB` · `JavaScript` · `Java` · `Go` · `Shell`  
+**Languages:** `Python` · `C#` · `C++` · `C` · `Fortran` · `MATLAB` · `JavaScript` · `Java` · `Go` · `Shell`
 
-**Backend & APIs:** `.NET Core` · `Django` · `Flask` · `Node.js` · `REST APIs` · `Service Integration` · `Microservices` · `Modular Backend Services` · `Serverless Applications`  
+**Backend & APIs:** `.NET Core` · `Django` · `Flask` · `Node.js` · `REST APIs` · `Service Integration` · `Microservices` · `Modular Backend Services` · `Serverless Applications`
 
-**Frontend:** `React` · `HTML5` · `CSS3` · `Bootstrap`  
+**Frontend:** `React` · `HTML5` · `CSS3` · `Bootstrap`
 
-**Architecture:** `Object-Oriented Programming` · `SOLID Principles` · `Clean Architecture` · `Modular Design` · `Design Patterns` · `UML`
+**Architecture:** `OOP` · `SOLID` · `Clean Architecture` · `Modular Design` · `Design Patterns` · `UML`
 
-### AI, Machine Learning & Data
+</details>
 
-**Frameworks:** `PyTorch` · `Keras` · `Hugging Face` · `LangChain`  
+<details>
+<summary><strong>AI, Machine Learning & Data</strong></summary>
 
-**AI & ML:** `Large Language Models` · `Transformers` · `RAG` · `AI Agents` · `Prompt Engineering` · `Fine-Tuning` · `Natural Language Processing` · `Machine Learning`  
+<br>
+
+**Frameworks:** `PyTorch` · `Keras` · `Hugging Face` · `LangChain`
+
+**AI & ML:** `LLMs` · `Transformers` · `RAG` · `AI Agents` · `Prompt Engineering` · `Fine-Tuning` · `NLP` · `Machine Learning`
 
 **Data & Analytics:** `SQL` · `BigQuery` · `Tableau` · `RStudio` · `Simulation Data Analysis` · `Predictive Modelling` · `Engineering Data Processing` · `Data Validation`
 
-### Scientific Computing & Simulation
+</details>
 
-**Methods:** `Numerical Methods` · `Solver Development` · `Parallel Computing` · `High-Performance Computing` · `CFD` · `Multiphysics Simulation` · `System-Level Modelling` · `Verification & Validation` · `Performance Profiling`  
+<details>
+<summary><strong>Scientific Computing & Simulation</strong></summary>
+
+<br>
+
+**Methods:** `Numerical Methods` · `Solver Development` · `Parallel Computing` · `HPC` · `CFD` · `Multiphysics Simulation` · `System-Level Modelling` · `Verification & Validation` · `Performance Profiling`
 
 **Tools:** `STAR-CCM+` · `Amesim` · `COMSOL` · `Abaqus` · `ANSYS` · `OpenFOAM` · `3DEXPERIENCE` · `HyperWorks` · `Simulink` · `Simscape` · `Dymola / Modelica` · `FMU` · `APDL` · `ParaView`
 
-### DevOps, Cloud & Delivery
+</details>
 
-**Platforms:** `Docker` · `Kubernetes` · `OpenShift` · `AWS` · `Linux` . `Prometheus` · `Grafana` 
+<details>
+<summary><strong>DevOps, Cloud & Delivery</strong></summary>
 
-**Delivery:** `Git` · `GitHub Actions` · `Azure DevOps` · `CI/CD` · `Tekton` · `Containerized Deployment` · `Monitoring & Observability` · `Application Security`  
+<br>
 
-**Testing & Ways of Working:** `Unit Testing` · `Integration Testing` · `TDD` · `BDD` · `Rapid Prototyping` · `Proof-of-Concept Development` · `Performance Optimization` · `Technical Documentation` · `Agile` · `SAFe` · `Scrum`
+**Platforms:** `Docker` · `Kubernetes` · `OpenShift` · `AWS` · `Linux`
+
+**CI/CD:** `Git` · `GitHub Actions` · `Azure DevOps` · `Tekton` · `Containerized Deployment`
+
+**Monitoring:** `Prometheus` · `Grafana` · `Monitoring & Observability`
+
+**Quality & Delivery:** `Application Security` · `Unit Testing` · `Integration Testing` · `TDD` · `BDD` · `Rapid Prototyping` · `Performance Optimization` · `Technical Documentation` · `Agile` · `SAFe` · `Scrum`
+
+</details>
 
 ## How I Work
 
@@ -67,24 +82,22 @@ and research environments.
 - I enjoy working with people from different technical backgrounds.
 - I like learning new tools when they are useful for solving a problem.
 
-## Project Highlights
+## GitHub Activity
 
-| Project | Description | Key Technology Used|
-|:---|:---|:---|
-| [**BoilerDrumSimulator**](https://github.com/arko92/BoilerDrumSimulator) | Boiler-drum simulation with AI-assisted water-level prediction. | Digital Twin · Simulation · C# |
-| [**OfflineRagChatbot**](https://github.com/arko92/OfflineRagChatbot) | Offline RAG chatbot for local document retrieval and question answering. | Generative AI · RAG · C# |
-| [**TwinFit**](https://github.com/arko92/TwinFit) | Prototype exploring a personal health Digital Twin concept. | Digital Twin · JavaScript |
-| [**car-dealership-app**](https://github.com/arko92/car-dealership-app) | Full-stack dealership application built with React and Django. | React · Django · Web |
-| [**Sentiment_analyzer**](https://github.com/arko92/Sentiment_analyzer) | Sentiment-analysis application built with Python and Flask. | NLP · Python · Flask |
+[![Arko's GitHub Stats](https://github-stats-extended.vercel.app/api?username=arko92&show_icons=true&include_all_commits=true&hide=contribs&custom_title=Arko%27s%20GitHub%20Stats&title_color=58A6FF&text_color=C9D1D9&icon_color=2DD4BF&ring_color=2DD4BF&border_color=30363D&bg_color=0D1117&border_radius=8&number_format=short)](https://github.com/arko92)
+
 
 ## Professional Certifications
 
-| Certification | Key Topics Covered | Credential |
-|:---|:---|:---|
-| **IBM Generative AI Engineering Professional Certificate** | LLMs, transformers, PyTorch, Hugging Face, RAG, LangChain, AI agents, and fine-tuning | [![Verify](https://img.shields.io/badge/Verify-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://coursera.org/verify/professional-cert/DACP6R8GM2II) |
-| **IBM Applied DevOps Engineering Professional Certificate** | Agile, microservices, Docker, Kubernetes, OpenShift, testing, CI/CD, security, and observability | [![Verify](https://img.shields.io/badge/Verify-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://coursera.org/verify/professional-cert/EAPOLH2GITJO) |
+**IBM Generative AI Engineering Professional Certificate**  
+`LLMs` · `Transformers` · `PyTorch` · `Hugging Face` · `RAG` · `LangChain` · `AI Agents` · `Fine-Tuning`  
+[![Verify](https://img.shields.io/badge/Verify-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://coursera.org/verify/professional-cert/DACP6R8GM2II)
+
+**IBM Applied DevOps Engineering Professional Certificate**  
+`Agile` · `Microservices` · `Docker` · `Kubernetes` · `OpenShift` · `Testing` · `CI/CD` · `Security` · `Observability`  
+[![Verify](https://img.shields.io/badge/Verify-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://coursera.org/verify/professional-cert/EAPOLH2GITJO)
 
 
-## Connect
+## Interested in connecting?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arkojyoti_Bhattacharjee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arko-b-115018106)
