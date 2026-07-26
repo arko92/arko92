@@ -97,6 +97,6 @@ and research environments.
 [![Verify](https://img.shields.io/badge/Verify-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://coursera.org/verify/professional-cert/EAPOLH2GITJO)
 
 
-## Interested in connecting?
+## Let's connect!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arkojyoti_Bhattacharjee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arko-b-115018106)
