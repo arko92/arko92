@@ -9,7 +9,7 @@ My work has involved building simulation models, engineering software,
 automation workflows, backend services, and AI-based applications.
 
 I have worked with multidisciplinary and distributed teams in both industrial
-and research environments.
+and research environments. I always look for opportunities where my work drives global change.
 
 ## What I Work On
 
