@@ -21,7 +21,7 @@ and research environments. I always look for opportunities where my work drives 
 ## What I Work With
 
 <details>
-<summary><strong>Software Development</strong></summary>
+<summary><strong>Software Development</strong> &nbsp; <code>▸ Click to expand</code></summary>
 
 <br>
 
@@ -36,7 +36,7 @@ and research environments. I always look for opportunities where my work drives 
 </details>
 
 <details>
-<summary><strong>AI, Machine Learning & Data</strong></summary>
+<summary><strong>AI, Machine Learning & Data</strong> &nbsp; <code>▸ Click to expand</code></summary>
 
 <br>
 
@@ -49,7 +49,7 @@ and research environments. I always look for opportunities where my work drives 
 </details>
 
 <details>
-<summary><strong>Scientific Computing & Simulation</strong></summary>
+<summary><strong>Scientific Computing & Simulation</strong> &nbsp; <code>▸ Click to expand</code></summary>
 
 <br>
 
@@ -60,7 +60,7 @@ and research environments. I always look for opportunities where my work drives 
 </details>
 
 <details>
-<summary><strong>DevOps, Cloud & Delivery</strong></summary>
+<summary><strong>DevOps, Cloud & Delivery</strong> &nbsp; <code>▸ Click to expand</code></summary>
 
 <br>
 
@@ -82,9 +82,11 @@ and research environments. I always look for opportunities where my work drives 
 - I enjoy working with people from different technical backgrounds.
 - I like learning new tools when they are useful for solving a problem.
 
+## External Contributions
+
+[![External PRs](https://img.shields.io/badge/GitHub-View_External_PRs-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Aarko92+-user%3Aarko92)
 
 [![Arko's GitHub Stats](https://github-stats-extended.vercel.app/api?username=arko92&show_icons=true&include_all_commits=true&hide=contribs&custom_title=Arko%27s%20GitHub%20Stats&title_color=58A6FF&text_color=C9D1D9&icon_color=2DD4BF&ring_color=2DD4BF&border_color=30363D&bg_color=0D1117&border_radius=8&number_format=short)](https://github.com/arko92)
-
 
 ## Professional Certifications
 
