@@ -86,13 +86,10 @@ and research environments. I always look for opportunities where my work drives 
 
 | Project | Highlight | PR | Article |
 |:---|:---|:---:|:---:|
+| **[Canonical Craft Application](https://github.com/canonical/craft-application)** | Improved filesystem exception handling during parts processing, preserving diagnostic messages and backward compatibility with comprehensive regression coverage | [#1328](https://github.com/canonical/craft-application/pull/1328) | |
 | **[Mastra](https://github.com/mastra-ai/mastra)** | Added minimal persistence for agent tool approvals, reducing persisted checkpoint size while supporting restart-safe approval workflows | [#21276](https://github.com/mastra-ai/mastra/pull/21276) | [Read on Medium](https://medium.com/@sunarbeit95/making-ai-agent-approvals-90-lighter-ab5ccd403891) |
 | **[NVIDIA Warp](https://github.com/NVIDIA/warp)** | Added support for executing Warp definitions directly from source strings | [#1715](https://github.com/NVIDIA/warp/pull/1715) | [Read on Medium](https://medium.com/@sunarbeit95/extending-nvidia-warp-executing-python-strings-as-fully-compiled-gpu-kernels-12b33393f00e) |
 | **[NVIDIA Warp](https://github.com/NVIDIA/warp)** | Fixed a race condition in parallel CPU module loading with JIT synchronization and regression coverage | [#1710](https://github.com/NVIDIA/warp/pull/1710) | [Read on Medium](https://medium.com/@sunarbeit95/debugging-a-cold-start-llvm-jit-race-in-nvidia-warp-4241b5ee021a) |
-
-[![View All External PRs](https://img.shields.io/badge/GitHub-View_All_External_PRs-238636?style=flat-square&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Aarko92+-user%3Aarko92)
-
-[![Arko's GitHub Stats](https://github-stats-extended.vercel.app/api?username=arko92&show_icons=true&include_all_commits=true&hide=contribs&custom_title=Arko%27s%20GitHub%20Stats&title_color=58A6FF&text_color=C9D1D9&icon_color=2DD4BF&ring_color=2DD4BF&border_color=30363D&bg_color=0D1117&border_radius=8&number_format=short)](https://github.com/arko92)
 
 ## Professional Certifications
 
